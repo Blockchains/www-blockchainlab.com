@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Blockchain Lab Intelligence</title>
+    <link>https://blockchainlab.com/intelligence</link>
+    <description>Theses and notes from Blockchain Lab, a global venture studio and digital asset development lab. Not investment advice.</description>
+    <item>
+      <title>The Venture Builders</title>
+      <link>https://blockchainlab.com/ventures/80-20-founder-venture-builder</link>
+      <description>Illustrative founder vesting, a protected 20% studio stake for 48 months, and 80% reserved for founders, teams and future capital.</description>
+    </item>
+    <item>
+      <title>Digital asset venture portfolio</title>
+      <link>https://blockchainlab.com/ventures/portfolio</link>
+      <description>STRCX, Staking.io, Custody.io, AltVaults and RCA Pad. Not an offer and not a performance claim.</description>
+    </item>
+    <item>
+      <title>Eight venture themes</title>
+      <link>https://blockchainlab.com/themes</link>
+      <description>Tokenised assets, programmable money, verified businesses, custody, staking, autonomous commerce, connected assets and vaults.</description>
+    </item>
+    <item>
+      <title>From @BlockchainLab</title>
+      <link>https://blockchainlab.com/insights</link>
+      <description>A dedicated URL and a narrowed reading for each public post on x.com/BlockchainLab.</description>
+    </item>
+    <item>
+      <title>Project white papers</title>
+      <link>https://blockchainlab.com/whitepaper</link>
+      <description>A dedicated page for each canonical public design paper that was not already in the historic Blockchain Lab PDF library.</description>
+    </item>
+    <item>
+      <title>When the archive still matters</title>
+      <link>https://blockchainlab.com/archive</link>
+      <description>Historic pages and papers stay at their original URLs. They are not the current offer.</description>
+    </item>
+  </channel>
+</rss>
